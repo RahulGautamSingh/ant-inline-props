@@ -4,7 +4,7 @@
 
     <!-- Inline version properties -->
     <property name="inline.slf4j.version"    value="1.7.36"/>
-    <property name="inline.commons.lang.version" value="3.12.0"/>
+    <property name="inline.commons.lang.version" value="3.20.0"/>
     <property name="inline.guava.version"    value="31.1-jre"/>
 
     <macrodef name="declare-logging-classpath-properties">
