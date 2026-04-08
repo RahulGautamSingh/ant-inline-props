@@ -3,7 +3,7 @@
          xmlns:artifact="antlib:org.apache.maven.artifact.ant">
 
     <!-- Inline version properties -->
-    <property name="inline.slf4j.version"    value="1.7.36"/>
+    <property name="inline.slf4j.version"    value="2.0.17"/>
     <property name="inline.commons.lang.version" value="3.12.0"/>
     <property name="inline.guava.version"    value="31.1-jre"/>
 
